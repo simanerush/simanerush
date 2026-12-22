@@ -1,3 +1,3 @@
 # Sima Nerush
 
-SwiftUI @ Apple 🍎
+SwiftUI x Swift @ Apple 🍎
